@@ -1,0 +1,6 @@
+CLIENTE;Ana;Soto;12345678;9;Los Aromos;120;Llanquihue;ana.soto@mail.com
+CLIENTE;Pedro;Rojas;18765432;K;Manuel Montt;450;Puerto Varas;pedro.rojas@mail.com
+GUIA;Camila;Vera;15987654;3;Del Lago;77;Frutillar;Inglés
+GUIA;Diego;Muñoz;16543210;5;San Pedro;89;Llanquihue;Alemán
+PROVEEDOR;Marcela;Díaz;13579246;8;Los Robles;12;Puerto Montt;Transportes Sur
+PROVEEDOR;Jorge;Fuentes;14682035;1;Bellavista;340;Llanquihue;Hotel Lago Azul
